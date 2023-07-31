@@ -1,6 +1,7 @@
 import pytest
 from votes.models import Vote
 
+
 @pytest.mark.django_db
 class TestCreateInCache:
     def test_create_cached_vote(self, create_channel, create_superuser, create_video):

@@ -1,7 +1,6 @@
 import pytest
 from django.urls import reverse
 from rest_framework import status
-from accounts.models import Account
 from core.utils import get_content_type_model
 
 
